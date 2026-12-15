@@ -263,15 +263,3 @@ order_routing_api/
 
 ---
 
-## What I'd Do Next (With More Time)
-
-1. **Persistence**: Add PostgreSQL with SQLAlchemy for durable state, driver hours, assignment history.
-2. **Authentication**: API keys or JWT for dispatcher access control.
-3. **Observability**: Structured logging, Prometheus metrics (`orders_routed_total`, `routing_latency_seconds`), OpenTelemetry tracing.
-4. **Real distances**: Integrate OSRM/Google Maps for actual road distances instead of haversine.
-5. **Time windows**: Add pickup/delivery time windows and driver shift schedules.
-6. **Reoptimization**: Periodic rebalancing when new orders arrive or drivers finish early.
-7. **Dashboard**: Simple web UI for dispatchers to view fleet status and manual override.
-8. **More tests**: Property-based testing (hypothesis) for routing rules, load testing with Locust.
-
----
