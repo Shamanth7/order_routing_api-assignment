@@ -1,4 +1,3 @@
-"""Integration tests for the FastAPI endpoints."""
 import pytest
 from httpx import AsyncClient, ASGITransport
 from app.main import app
