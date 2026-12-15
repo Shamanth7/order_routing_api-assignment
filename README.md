@@ -241,11 +241,11 @@ score=142.3 (size_utilization=45.2%, correct_reefer, express_driver_rating=4.5, 
 order_routing_api/
 ├── app/
 │   ├── __init__.py
-│   ├── main.py           # FastAPI app & endpoints
-│   ├── models.py         # Pydantic models
-│   ├── data_loader.py    # CSV loading & validation
-│   ├── routing.py        # Haversine, rules, scoring
-│   └── state.py          # Thread-safe in-memory state
+│   ├── main.py           
+│   ├── models.py         
+│   ├── data_loader.py   
+│   ├── routing.py        
+│   └── state.py         
 ├── data/
 │   ├── drivers.csv
 │   ├── trucks.csv
@@ -254,8 +254,8 @@ order_routing_api/
 │   └── DATA_DICTIONARY.md
 ├── tests/
 │   ├── __init__.py
-│   ├── test_routing.py   # Unit tests for rules & scoring
-│   └── test_api.py       # Integration tests for endpoints
+│   ├── test_routing.py   
+│   └── test_api.py       
 ├── requirements.txt
 ├── pyproject.toml
 └── README.md
