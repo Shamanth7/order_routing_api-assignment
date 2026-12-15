@@ -1,4 +1,3 @@
-"""Tests for routing rules and scoring."""
 import pytest
 from app.models import (
     Driver, Truck, Order, Location, Depot, LicenceClass,
